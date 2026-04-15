@@ -1,0 +1,12 @@
+train: C:/Users/nurkal022/Desktop/sayan_yolo_redbull/dataset/train/images
+val:   C:/Users/nurkal022/Desktop/sayan_yolo_redbull/dataset/val/images
+
+nc: 3
+names: ['can', 'logo', 'text']
+
+roboflow:
+  workspace: nurlastdey
+  project: nurlastdey
+  version: dataset
+  license: Private
+  url: https://app.roboflow.com/nurlastdey/nurlastdey/dataset
