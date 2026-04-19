@@ -1,8 +1,9 @@
-train: C:/Users/nurkal022/Desktop/sayan_yolo_redbull/dataset/train/images
-val:   C:/Users/nurkal022/Desktop/sayan_yolo_redbull/dataset/val/images
+path: C:/Users/nurkal022/Desktop/sayan_yolo_redbull_copy
+train: dataset/train/images
+val: dataset/val/images
 
-nc: 3
-names: ['can', 'logo', 'text']
+nc: 6
+names: ['deformed_bottl', 'misaligned_label', 'missing_cap', 'missing_label', 'neck_deformed', 'normal']
 
 roboflow:
   workspace: nurlastdey

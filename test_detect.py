@@ -1,7 +1,9 @@
+from pathlib import Path
+
 from ultralytics import YOLO
 
 # Load a model
-model = YOLO(r"sayan_yolo_redbull\runs\detect\redbull_3classes3\weights\best.pt")  # pretrained YOLO26n model
+model = YOLO(str(Path("runs/detect/bottle_6classes_v30/weights/best.pt")))
 
 # Run batched inference on a list of images
 results = model(["test/16.jpeg","test/33.jpg","test/18.jpg","test/19.jpg","test/14.jpg","test/15.jpg"])  # return a list of Results objects

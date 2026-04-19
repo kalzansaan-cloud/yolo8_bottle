@@ -1,0 +1,11 @@
+path: C:/Users/nurkal022/Desktop/sayan_yolo_redbull_copy
+train: dataset_small/train/images
+val: dataset_small/val/images
+nc: 6
+names:
+- deformed_bottl
+- misaligned_label
+- missing_cap
+- missing_label
+- neck_deformed
+- normal
